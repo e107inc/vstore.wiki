@@ -2,14 +2,14 @@
 
 Vstore is a shopping cart plugin for the e107 2.x CMS.
 
-### Contents
+### Getting started
 
 1. [Installation](Installation)
 1. [Configuration](Configuration)
-   * Preferences
-   * Email templates
-   * Invoice settings
-   * Gateways
+   * [Preferences](Configuration#preferences)
+   * [Email templates](Configuration#emailtemplates)
+   * [Invoice settings](Configuration#invoicesettings)
+   * [Gateways](Configuration#gateways)
 1. [Categories](Categories)
 1. [Products](Products)
 1. [Product variations](Product-variations)
@@ -17,6 +17,7 @@ Vstore is a shopping cart plugin for the e107 2.x CMS.
 1. [Sales](Sales)
 1. [Customers](Customers)
 1. [Statistics](Statistics)
+
 
 
 
